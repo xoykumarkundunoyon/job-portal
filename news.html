@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#006a4e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>নতুন চাকরির খবর</title>
 <meta name="claude:search" content="A Bangla and English portal of Bangladesh government job circulars with deadlines, countdowns, apply links, grade and date filters, an age check, CV matching for Arthi Mitra and an application tracker.">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -53,6 +54,32 @@ button:hover,.btn:hover{transform:translateY(-1px)}
 .lock .links{justify-content:center}
 #pwMsg{font-weight:700;color:var(--r)}
 #cvBox:not(:empty){animation:rise .4s ease both}
+</style>
+<style id="responsive">
+img,svg{max-width:100%}
+body{overflow-wrap:anywhere}
+@media(max-width:700px){
+ body{font-size:16px;padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .wrap{padding-left:12px;padding-right:12px}
+ input,select,button,.btn{min-height:44px;font-size:16px}
+ .btn{display:inline-flex;align-items:center;justify-content:center}
+ header{padding:16px 0}h1{font-size:1.25rem}#time{font-size:1.7rem}
+ #nav{position:fixed;top:auto;bottom:0;left:0;right:0;border-top:1px solid var(--bd);border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}
+ #nav .wrap{justify-content:space-around;overflow:visible;padding:6px 4px;gap:0}
+ #nav a{font-size:.8rem;padding:6px 4px;text-align:center;min-height:44px;display:flex;align-items:center}
+ #theme{margin-left:0;min-width:44px;padding:4px}
+ [id]{scroll-margin-top:8px}
+ .stats{grid-template-columns:1fr 1fr}
+ .filters{grid-template-columns:1fr 1fr}
+ .filters>div:first-child{grid-column:1/-1}
+ #tabs button,#jobs a{flex:1 1 100%}
+ .links>*{flex:1 1 130px}
+ .job select{min-height:44px}
+ .job:hover{transform:none}
+ #up{bottom:calc(78px + env(safe-area-inset-bottom));right:12px}
+ .cvb{padding:12px}
+ table{min-width:0!important;font-size:.82rem}td,th{padding:5px}
+}
 </style>
 </head>
 <body><main class="wrap" style="padding-top:16px;padding-bottom:30px">
