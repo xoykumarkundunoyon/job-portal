@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BD Govt Job Circular Matching Portal For Arthi Mitra</title>
+<meta name="claude:search" content="A Bangla and English portal of Bangladesh government job circulars with deadlines, countdowns, apply links, grade and date filters, an age check, CV matching for Arthi Mitra and an application tracker.">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f4;--card:#fff;--tx:#10201b;--mu:#566862;--bd:#dde5e2;--g:#006a4e;--gs:#e5f3ee;--r:#c4213a;--rs:#fdecee;--a:#8a5a00;--as:#fff4da}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1614;--card:#16211e;--tx:#e7efec;--mu:#9db0a9;--bd:#2a3a35;--g:#2fbf8f;--gs:#163329;--r:#ff6b7d;--rs:#3a1c22;--a:#f2c14e;--as:#352a10}}
+:root[data-theme=dark]{--bg:#0e1614;--card:#16211e;--tx:#e7efec;--mu:#9db0a9;--bd:#2a3a35;--g:#2fbf8f;--gs:#163329;--r:#ff6b7d;--rs:#3a1c22;--a:#f2c14e;--as:#352a10}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.6 'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+.wrap{max-width:1180px;margin:auto;padding:0 16px}
+a{color:var(--g)}
+button,input,select{font:inherit;color:inherit}
+input,select{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 10px;width:100%}
+button,.btn{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:7px 13px;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block;color:var(--tx)}
+button.on,.btn.pri{background:#006a4e;border-color:#006a4e;color:#fff}
+:focus-visible{outline:3px solid #e8a317;outline-offset:2px}
+.panel,.job{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:linear-gradient(135deg,#062b20,#006a4e);color:#fff;padding:26px 0 22px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center}
+h1{font-size:1.75rem;line-height:1.25}
+.clock{background:#0004;border:1px solid #fff3;border-radius:16px;padding:14px 18px;min-width:0}
+#time{font-size:2.1rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.qrow{display:flex;gap:8px;align-items:center;border-top:1px solid #fff3;margin-top:8px;padding-top:8px}
+#quote{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem}
+#nq{background:#fff2;color:#fff;border-color:#fff4;padding:1px 9px}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}h1{font-size:1.35rem}#quote{white-space:normal}}
+</style>
+<header><div class="wrap hero">
+<div><h1>BD Govt Job Circular Matching Portal For Arthi Mitra</h1><p>চলমান সরকারি সার্কুলার · Grade 20–1 · বয়স ও যোগ্যতা যাচাই · আবেদন ট্র্যাকার</p></div>
+<div class="clock"><div>ঢাকা, বাংলাদেশ</div><div id="time">--:--:--</div><div id="date"></div>
+<div class="qrow"><span id="quote"></span><button id="nq" aria-label="নতুন কোটেশন">↻</button></div></div>
+</div></header>
+<style>
+main{padding-top:16px;padding-bottom:30px}
+main>*{margin-bottom:14px}
+.note{background:var(--as);border:1px solid var(--a);border-radius:12px;padding:10px 14px}
+#urgent{background:var(--rs);border:1px solid var(--r);border-radius:12px;padding:10px 14px}
+.me{display:flex;flex-wrap:wrap;gap:14px;align-items:end}
+.me label{display:block;font-weight:600}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;align-items:end}
+.filters label{font-size:.85rem;font-weight:600}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+</style>
+<main class="wrap">
+<div class="note">⚠️ তথ্য সংগ্রহ: <b>২২ ডিসেম্বর ২০২৬</b>। নিচের কার্ডগুলো নিজে থেকে বদলায় না এবং সব সার্কুলার এখানে আছে এমন নিশ্চয়তা নেই। বেশিরভাগ তথ্য সংবাদ ও চাকরির সাইট থেকে নেওয়া, তাই আবেদনের আগে অফিসিয়াল বিজ্ঞপ্তি মিলিয়ে নিন। <b>আবেদন করুন শুধু <u>.teletalk.com.bd</u> বা প্রতিষ্ঠানের নিজস্ব সাইটে।</b> “bdteletalk.com.bd” জাতীয় সাইট টেলিটকের অফিসিয়াল ঠিকানা নয়।</div>
+<div id="urgent" hidden></div>
+<section class="panel me">
+<div><label for="dob">জন্ম তারিখ (বয়স যাচাই)</label><input type="date" id="dob"></div>
+<div id="ageMsg"></div>
+</section>
+<section class="panel filters">
+<div><label for="q">খুঁজুন</label><input id="q" type="search" placeholder="Programmer, LGED..."></div>
+<div><label for="grade">গ্রেড</label><select id="grade"><option value="">সকল গ্রেড</option><option value="1-9">Grade 9–1 (Officer)</option><option value="10-12">Grade 12–10</option><option value="16-16">শুধু Grade 16</option><option value="13-18">Grade 18–13</option><option value="19-20">Grade 19–20 (সাজেস্ট নয়)</option></select></div>
+<div><label for="from">তারিখ থেকে</label><input type="date" id="from"></div>
+<div><label for="to">তারিখ পর্যন্ত</label><input type="date" id="to"></div>
+<div><label for="sort">সাজান</label><select id="sort"><option value="end">শেষ তারিখ আগে</option><option value="match">ম্যাচ আগে</option><option value="grade">উচ্চ গ্রেড আগে</option></select></div>
+<div><button id="reset">রিসেট</button></div>
+</section>
+<div class="tabs" id="tabs"><button data-v="all" class="on">সব চলমান</button><button data-v="sug">★ Suggested For Arthi Mitra</button><button data-v="saved">আমার ট্র্যাকার</button></div>
+<p id="count" role="status"></p>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:14px}
+.job{display:flex;flex-direction:column;gap:8px;min-width:0}
+.job.sug{border:2px solid var(--g)}
+.job h3{font-size:1.08rem;line-height:1.35}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border-radius:99px;padding:1px 10px;font-size:.8rem;font-weight:700;background:var(--bg);border:1px solid var(--bd)}
+.chip.y{background:var(--gs);color:var(--g)}.chip.u{background:var(--rs);color:var(--r)}.chip.c{background:var(--as);color:var(--a)}
+ul{list-style:none}li{border-top:1px dashed var(--bd);padding:5px 0;font-size:.9rem}
+.links{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}
+.src{font-size:.8rem;color:var(--mu)}
+</style>
+<section class="grid" id="grid"></section>
+<section class="panel" id="feed" hidden><h2>🆕 অটো সংগ্রহ করা নতুন খবর (যাচাই বাকি)</h2><p class="src" id="feedTime"></p><ul id="feedList"></ul></section>
+
+<details class="panel"><summary><b>➕ নতুন সার্কুলার যোগ করুন</b> (এই ব্রাউজারে সেভ থাকবে)</summary>
+<form id="add" class="filters" style="margin-top:10px">
+<div><label for="n_org">প্রতিষ্ঠান</label><input id="n_org" required></div>
+<div><label for="n_post">পদের নাম</label><input id="n_post" required></div>
+<div><label for="n_grade">গ্রেড (১–২০)</label><input id="n_grade" type="number" min="1" max="20"></div>
+<div><label for="n_end">শেষ তারিখ</label><input id="n_end" type="date" required></div>
+<div><label for="n_apply">ডিরেক্ট আবেদন লিংক</label><input id="n_apply" type="url" required placeholder="https://"></div>
+<div><label for="n_circ">ডিরেক্ট সার্কুলার লিংক</label><input id="n_circ" type="url" required placeholder="https://"></div>
+<div><button class="on">যোগ করুন</button></div>
+</form></details>
+
+<details class="panel"><summary><b>💰 বেতন স্কেল ২০২৬ (প্রারম্ভিক মূল বেতন)</b></summary><p class="src">ধাপে ধাপে কার্যকর হচ্ছে; পূর্ণ হার ১ জুলাই ২০২৭ থেকে। গেজেট মিলিয়ে নিন।</p><div id="pay" class="chips"></div></details>
+<details class="panel"><summary><b>🔎 প্রতিদিন যেখানে নতুন সার্কুলার দেখবেন</b></summary>
+<p><a href="https://alljobs.teletalk.com.bd" target="_blank" rel="noopener">Teletalk AllJobs</a> · <a href="http://bpsc.teletalk.com.bd" target="_blank" rel="noopener">BPSC আবেদন</a> · <a href="https://erecruitment.bb.org.bd" target="_blank" rel="noopener">Bangladesh Bank e-Recruitment</a></p></details>
+
+<style>
+.cv{padding:0;overflow:hidden}
+.cvh{background:linear-gradient(120deg,#0f172a,#005c43);color:#fff;padding:22px}
+.cvb{padding:18px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:10px;min-width:520px}
+td,th{border:1px solid var(--bd);padding:7px 10px;text-align:left}
+footer{text-align:center;padding:20px;border-top:1px solid var(--bd);color:var(--mu)}
+</style>
+</main>
+<footer><p>Direct Circular/PDF &amp; Apply Links • Active Circulars Only • Smart CV Matching</p><p><b>system developed by Joy-2026-27</b></p></footer>
+<script>
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* post = [name, grade|null, education, match: y=মেলে c=যাচাই n=মেলে না] */
+const TJ='https://teletalkjob.com/',GJ='https://govtjobs.bd/';
+function J(id,org,end,apply,circ,posts,o={}){return Object.assign({id,org,end,apply,circ,posts},o)}
+const T=h=>'https://'+h+'.teletalk.com.bd';
+const BASE=[
+J('nsi','জাতীয় নিরাপত্তা গোয়েন্দা (NSI) — ৭৪৬ পদ','2026-12-23T20:00',T('ndr'),TJ+'nsi-job-circular-2026/',[
+['সহকারী প্রোগ্রামার (১)',9,'CSE/EEE/ICT অনার্স, ন্যূনতম ২য় শ্রেণি','y'],['সহকারী পরিচালক (১৫৮)',9,'১ম শ্রেণির মাস্টার্স বা ন্যূনতম ২য় শ্রেণির অনার্স, কম্পিউটার দক্ষতা','y'],['ফিল্ড অফিসার (৯৩)',10,'২য় শ্রেণির স্নাতক; শারীরিক মাপ প্রযোজ্য','c'],['কম্পিউটার অপারেটর (৪)',13,'বিজ্ঞানে স্নাতক + টাইপিং গতি','y'],['অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (৫৪)',16,'বিজ্ঞপ্তি দেখুন','n'],['গাড়িচালক (১২)',16,'ড্রাইভিং লাইসেন্স','n'],['অফিস সহায়ক ও অন্যান্য',20,'পদভেদে','n']],{ref:'2026-11-01',note:'ফি ২৬ ডিসেম্বর রাত ৮টার মধ্যে। বয়স গণনার তারিখ নিয়ে সূত্রে গরমিল আছে (১ জানু বনাম ১ নভে ২০২৬) — PDF দেখুন।'}),
+J('bbad','বাংলাদেশ ব্যাংক — সহকারী পরিচালক (১৫০)','2026-12-27T23:59','https://erecruitment.bb.org.bd','https://bdpublicnews.com/job/bangladesh-bank-assistant-director-job-circular-2026/',[['সহকারী পরিচালক',9,'যেকোনো বিষয়ে ৪ বছরের স্নাতক বা স্নাতকোত্তর','y']],{min:21,note:'ফি যাচাই ৩০ ডিসেম্বর পর্যন্ত। শেষ দিনের সঠিক সময় যাচাই করুন।'}),
+J('acc','দুর্নীতি দমন কমিশন (ACC) — ১৫৯ পদ','2026-12-31T17:00',T('acc'),TJ+'acc-job-circular/',[['সহকারী পরিদর্শক (১৫)',11,'২য় শ্রেণির স্নাতক','y'],['ডাটা এন্ট্রি/কন্ট্রোল অপারেটর (১২০)',16,'HSC + টাইপিং + অ্যাপটিটিউড টেস্ট','n'],['ক্যাশিয়ার (১)',16,'HSC (কমার্স)','n'],['হিসাবরক্ষক',11,'কমার্সে স্নাতক','n']],{ref:'2026-12-01'}),
+J('bbs','বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) — ১৯৬ পদ','2026-12-31T17:00',T('bbs'),GJ+'bbs/',[['কম্পিউটার অপারেটর (২)',13,'বিজ্ঞানে অনার্স + টাইপিং + অ্যাপটিটিউড টেস্ট','y'],['সাঁটমুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর (৩)',14,'ন্যূনতম HSC + শর্টহ্যান্ড কোর্স','c'],['কম্পিউটার মুদ্রাক্ষরিক (১৩)',16,'HSC + টাইপিং','n'],['অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (২১)',16,'HSC + টাইপিং','n'],['গাড়িচালক (১)',16,'ড্রাইভিং লাইসেন্স','n'],['পরিসংখ্যান সহকারী ও অন্যান্য',13,'পদভেদে','c']]),
+J('hed','স্বাস্থ্য প্রকৌশল অধিদপ্তর (HED) — ১১২ পদ','2026-12-31T16:00',T('hed'),GJ+'hed/',[['কম্পিউটার অপারেটর (১)',13,'বিজ্ঞানে অনার্স','y'],['সাঁটলিপিকার কাম কম্পিউটার অপারেটর (১)',13,'২য় শ্রেণির স্নাতক + শর্টহ্যান্ড যাচাই করুন','c'],['অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (৪২)',16,'HSC, ২য় বিভাগ','n'],['গাড়িচালক (৮)',16,'ড্রাইভিং লাইসেন্স','n'],['উচ্চমান সহকারী (১)',14,'২য় শ্রেণির স্নাতক','c'],['অফিস সহায়ক (৫৯)',20,'SSC','n']]),
+J('sbc','সাধারণ বীমা কর্পোরেশন — ১৯৯ পদ','2027-01-05T17:00',T('sbc'),'https://www.ajkerbongo.com/sbc-job-circular-2026/',[['অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (১২২)',16,'বিজ্ঞপ্তি দেখুন','n'],['গাড়িচালক (১২)',16,'ড্রাইভিং লাইসেন্স','n'],['অফিস সহায়ক (৬৫)',20,'বিজ্ঞপ্তি দেখুন','n']],{ref:'2026-12-01',note:'এই সার্কুলারের গ্রেড (১৬/২০) অফিসিয়াল PDF থেকে মিলিয়ে নিন।'}),
+J('ccb','বাংলাদেশ প্রতিযোগিতা কমিশন — ৩ পদ','2027-01-05T17:00',T('ccb'),TJ+'ccb-job-circular/',[['সহকারী পরিচালক',9,'অর্থনীতি/আইন/কমার্স (গবেষণা পদে পরিসংখ্যানও)','n']],{ref:'2027-01-05'}),
+J('army','বাংলাদেশ সেনাবাহিনী — ধর্মীয় উপদেষ্টা পদ (১৩৬)','2027-01-08T23:59',T('baccp'),GJ+'baccp/',[['ধর্মীয় উপদেষ্টা',null,'ধর্মীয় যোগ্যতা সংশ্লিষ্ট','n']]),
+J('mora','ধর্ম বিষয়ক মন্ত্রণালয় — ১০ পদ','2027-01-10T17:00',T('mora'),GJ+'mora/',[['অস্থায়ী পদ',null,'বিজ্ঞপ্তি দেখুন','c']]),
+J('brri','ধান গবেষণা ইনস্টিটিউট (BRRI) — ৪৬ পদ','2027-01-11T17:00',T('brri'),TJ+'government-jobs/',[['১৮ ক্যাটাগরি',null,'পদভেদে','c']]),
+J('dphe','জনস্বাস্থ্য প্রকৌশল অধিদপ্তর (DPHE) — ২১ পদ','2027-01-12T16:00',T('dphe'),'https://ezjobsbangla.com/job-circular/dphe-job-circular',[['উচ্চমান সহকারী',null,'বিজ্ঞপ্তি দেখুন','c']]),
+J('land','ভূমি মন্ত্রণালয় — সার্ভেয়ার (৩০২)','2027-01-12T17:00',T('minlandir'),GJ+'ministry-of-land/',[['সার্ভেয়ার',14,'বিজ্ঞপ্তি দেখুন','c']],{ref:'2026-12-13'}),
+J('bitac','বিটাক (BITAC) — ৬৯ পদ','2027-01-14T17:00',T('bitac'),'https://muktokontho.org/news/88070/bitac-recruitment-69-posts',[['অ্যাসিস্ট্যান্ট প্রোগ্রামার (১)',null,'CS/CSE/EEE/ICT স্নাতক','y'],['টেকনিক্যাল ও অন্যান্য পদ',null,'পদভেদে','c']],{ref:'2026-12-01'}),
+J('lged','LGED — রাজস্ব খাতের স্থায়ী পদ (২৬৩)','2027-01-14T17:00',T('lged'),'https://lged.gov.bd/pages/notices/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%83-%E0%A6%8F%E0%A6%B2%E0%A6%9C%E0%A6%BF%E0%A6%87%E0%A6%A1%E0%A6%BF%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BE%E0%A6%AE%E0%A7%8B%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF-t9dmmk-6b1a689cde32d1e6ffdaf4ed',[['হিসাবরক্ষক (২০)',13,'কমার্সে স্নাতক','n'],['উচ্চমান সহকারী (২০)',14,'স্নাতক + কম্পিউটার দক্ষতা','c'],['সার্ভেয়ার (২২৩)',16,'সার্ভে ডিপ্লোমা','n']],{ref:'2026-12-08',own:1}),
+J('bbr','বাংলাদেশ ব্যাংক — সহকারী পরিচালক, গবেষণা (১৮)','2027-01-17T23:59','https://erecruitment.bb.org.bd','https://en.prothomalo.com/youth/education/h0bvlgc2v9',[['সহকারী পরিচালক (গবেষণা)',9,'বিষয়ের শর্ত বিজ্ঞপ্তিতে দেখুন','c']]),
+J('ciid','কাস্টমস গোয়েন্দা ও তদন্ত (CIID) — ১০৮ পদ','2027-01-19T17:00',T('ciid'),GJ+'ciid/',[['কম্পিউটার অপারেটর (১)',13,'বিজ্ঞানে অনার্স','y'],['সাঁটলিপিকার কাম কম্পিউটার অপারেটর (১)',13,'২য় শ্রেণির স্নাতক + শর্টহ্যান্ড যাচাই করুন','c'],['অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (৭)',16,'HSC, ২য় বিভাগ','n'],['গাড়িচালক (৫)',16,'ড্রাইভিং লাইসেন্স','n'],['উচ্চমান সহকারী ও অন্যান্য',14,'পদভেদে','c'],['সিপাই (৭০)',17,'SSC; শারীরিক মাপ যাচাই করুন','n']]),
+J('bpsc','BPSC নন-ক্যাডার — ১,০১৭ পদ','2027-01-20T18:00','http://bpsc.teletalk.com.bd',GJ+'bpsc-non-cadre/',[['প্রভাষক, কম্পিউটার (নোটিশ ১২৮)',9,'CS/CSE ডিগ্রি; শ্রেণির শর্ত আছে','y'],['সহকারী ডাটাবেস অ্যাডমিন (১৩৬)',9,'৪ বছরের CSE স্নাতক, ২য় শ্রেণি + অ্যাপটিটিউড টেস্ট','y'],['সহকারী মেইনটেন্যান্স ইঞ্জিনিয়ার (১৪০)',9,'B.Sc. Engg. (CS/EEE) — ডিগ্রি গ্রহণযোগ্যতা যাচাই করুন','c'],['সিস্টেম অ্যানালিস্ট (১৪৫)',9,'কম্পিউটার সোসাইটির সদস্যপদ লাগবে','c']],{start:'2026-12-30T12:00',ref:'2026-12-01',note:'ফি ২৩ জানুয়ারি সন্ধ্যা ৬টা পর্যন্ত।'}),
+J('biwta','BIWTA — ১৩৮ পদ','2027-01-20T17:00',T('biwta'),GJ+'biwta/',[['সহকারী পরিচালক ইত্যাদি (৬)',9,'স্নাতকোত্তর; বিষয়ের শর্ত যাচাই করুন','c'],['অ্যাসাইনমেন্ট অফিসার ইত্যাদি (৫)',11,'স্নাতকোত্তর','c'],['গাড়িচালক (১)',16,'ড্রাইভিং লাইসেন্স','n'],['ডেমোনস্ট্রেটর, ওয়ার্কশপ (১)',16,'ইঞ্জিন কোর্স','n'],['গ্রিজার, লস্কর, তোপাস ইত্যাদি',19,'SSC','n']],{ref:'2026-12-01'}),
+J('djmu','জুলাই গণঅভ্যুত্থান অধিদপ্তর (DJMU) — ১৪ পদ','2027-01-20T17:00',T('djmu'),'https://ezjobsbangla.com/job-circular/djmu-job-circular',[['কম্পিউটার অপারেটর (২)',13,'বিজ্ঞানে অনার্স + টাইপিং','y'],['উচ্চমান সহকারী (২)',14,'২য় শ্রেণির স্নাতক + টাইপিং','y'],['অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (৩)',16,'HSC, ২য় বিভাগ + টাইপিং','n'],['গাড়িচালক (২)',16,'ড্রাইভিং লাইসেন্স','n'],['অফিস সহায়ক (৪)',20,'SSC','n']],{ref:'2026-12-01'})
+];
+let custom=store.get('custom',[]),track=store.get('track',{}),view='all';
+const at=s=>new Date(s+':00+06:00');
+const bn=d=>d.toLocaleDateString('bn-BD',{timeZone:'Asia/Dhaka',day:'numeric',month:'long',year:'numeric'});
+const num=n=>n.toLocaleString('bn-BD');
+function ageState(j){
+  const v=$('dob').value;if(!v)return'';
+  const ref=(j.ref||j.end.slice(0,10)),shift=n=>(+ref.slice(0,4)-n)+ref.slice(4);
+  if(v<shift(32))return'over';
+  if(v>shift(j.min||18))return'under';
+  return'ok';
+}
+const isOp=p=>/কম্পিউটার অপারেটর|computer operator/i.test(p[0]);
+const good=p=>(p[3]==='y'||(p[1]===16&&isOp(p)))&&!(p[1]>18)&&(p[1]!==16||isOp(p));
+const suggested=j=>j.posts.some(good)&&!['over','under'].includes(ageState(j));
+function left(j){const ms=at(j.end)-Date.now(),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);return d>0?`${num(d)} দিন ${num(h)} ঘণ্টা বাকি`:`মাত্র ${num(h)} ঘণ্টা বাকি!`}
+function gcal(j){const f=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,''),e=at(j.end);return'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('আবেদনের শেষ সময়: '+j.org)+'&dates='+f(new Date(e-36e5))+'/'+f(e)+'&details='+encodeURIComponent(j.apply)}
+const STAT=['ট্র্যাক করুন','আগ্রহী','ফর্ম জমা দিয়েছি (ফি বাকি)','ফি পরিশোধ সম্পন্ন'];
+function card(j){
+  const s=suggested(j),a=ageState(j),t=track[j.id]||0,soon=at(j.end)-Date.now()<3*864e5;
+  const lab={y:['y','✓ যোগ্যতা মেলে'],c:['c','? যাচাই করুন'],n:['','✗ মেলে না']};
+  return `<article class="job ${s?'sug':''}">
+  <div class="chips">${s?'<span class="chip y">★ Suggested For Arthi Mitra</span>':''}<span class="chip ${soon?'u':''}">⏳ ${left(j)}</span>${a==='over'?'<span class="chip u">বয়স ৩২ পার (কোটা/শিথিলতা দেখুন)</span>':a==='under'?'<span class="chip u">ন্যূনতম বয়সের কম</span>':a?'<span class="chip y">বয়স ঠিক আছে</span>':''}${j.start&&at(j.start)>Date.now()?`<span class="chip c">আবেদন শুরু ${bn(at(j.start))}</span>`:''}</div>
+  <h3>${esc(j.org)}</h3><div>শেষ তারিখ: <b>${bn(at(j.end))}</b></div>
+  <ul>${j.posts.map(p=>`<li><b>${esc(p[0])}</b> ${p[1]?`<span class="chip">Grade ${p[1]}</span>`:''} <span class="chip ${p[1]>18||(p[1]===16&&!isOp(p))?'':lab[p[3]][0]}">${p[1]>18?'সাজেস্ট নয় (19–20)':p[1]===16&&!isOp(p)?'সাজেস্ট নয় (কম্পিউটার অপারেটর নয়)':lab[p[3]][1]}</span><br><span class="src">${esc(p[2])}</span></li>`).join('')}</ul>
+  ${j.note?`<p class="src">ℹ️ ${esc(j.note)}</p>`:''}
+  <div class="links"><a class="btn pri" href="${esc(j.apply)}" target="_blank" rel="noopener">আবেদন সাইট ↗</a><a class="btn" href="${esc(j.circ)}" target="_blank" rel="noopener">বিজ্ঞপ্তি ↗</a><a class="btn" href="${gcal(j)}" target="_blank" rel="noopener">📅 রিমাইন্ডার</a></div>
+  <select data-id="${esc(j.id)}" aria-label="আবেদনের অবস্থা">${STAT.map((x,i)=>`<option value="${i}" ${i===t?'selected':''}>${x}</option>`).join('')}</select>
+  <p class="src">${t===2?'⚠️ টেলিটকে ফি সাধারণত ৭২ ঘণ্টার মধ্যে দিতে হয়। ':''}বিজ্ঞপ্তি লিংকের সূত্র: ${esc(new URL(j.circ).hostname)}${j.own?' (আপনার দেওয়া লিংক)':''}${j.custom?` · <button data-del="${esc(j.id)}">মুছুন</button>`:''}</p></article>`;
+}
+function render(){
+  const now=Date.now(),live=[...BASE,...custom].filter(j=>at(j.end)>now);
+  const q=$('q').value.trim().toLowerCase(),g=$('grade').value,from=$('from').value,to=$('to').value;
+  const[lo,hi]=g?g.split('-').map(Number):[];
+  let list=(g?live.map(j=>({...j,posts:j.posts.filter(p=>p[1]>=lo&&p[1]<=hi)})):live).filter(j=>{
+    if(!j.posts.length)return false;
+    if(q&&!(j.org+j.id+j.posts.flat().join(' ')).toLowerCase().includes(q))return false;
+    if(from&&j.end.slice(0,10)<from)return false;
+    if(to&&j.start&&j.start.slice(0,10)>to)return false;
+    if(to&&!j.start&&j.end.slice(0,10)>to)return false;
+    if(view==='sug'&&!suggested(j))return false;
+    if(view==='saved'&&!track[j.id])return false;
+    return true});
+  const top=j=>Math.min(...j.posts.map(p=>p[1]||99)),s=$('sort').value;
+  list.sort((a,b)=>(s==='match'?suggested(b)-suggested(a):s==='grade'?top(a)-top(b):0)||at(a.end)-at(b.end));
+  $('count').textContent=`${num(list.length)}টি দেখানো হচ্ছে · চলমান মোট ${num(live.length)}টি · সাজেস্টেড ${num(live.filter(suggested).length)}টি`;
+  $('grid').innerHTML=list.map(card).join('')||'<div class="panel">এই ফিল্টারে কোনো সার্কুলার নেই।</div>';
+  const u=live.filter(j=>suggested(j)&&at(j.end)-now<6*864e5&&track[j.id]!==3).sort((a,b)=>at(a.end)-at(b.end));
+  $('urgent').hidden=!u.length;
+  $('urgent').innerHTML='🔔 <b>শিগগির শেষ হচ্ছে (আপনার জন্য সাজেস্টেড):</b><br>'+u.map(j=>`${esc(j.org)} — ${left(j)} · <a href="${esc(j.apply)}" target="_blank" rel="noopener">আবেদন ↗</a>`).join('<br>');
+}
+const QUOTES=['নিজেকে জয় করাই সবচেয়ে বড় জয়- গৌতম বুদ্ধ','ঘৃণা দিয়ে ঘৃণা থামে না, ভালোবাসায় থামে- গৌতম বুদ্ধ','মানুষ নিজেই নিজের আশ্রয়- গৌতম বুদ্ধ','কর্মে তোমার অধিকার, ফলে নয়- ভগবত গীতা','নিজেই নিজেকে টেনে তোলো- ভগবত গীতা','জ্ঞানের মতো পবিত্র আর কিছু নেই- ভগবত গীতা','সাফল্য ও ব্যর্থতায় সমান থাকো- ভগবত গীতা'];
+let qi=Math.floor(Math.random()*QUOTES.length);
+const quote=()=>{$('quote').textContent=$('quote').title=QUOTES[qi]};
+const next=()=>{qi=(qi+1+Math.floor(Math.random()*(QUOTES.length-1)))%QUOTES.length;quote()};
+$('nq').onclick=next;quote();setInterval(next,30000);
+function tick(){const n=new Date();$('time').textContent=n.toLocaleTimeString('en-US',{timeZone:'Asia/Dhaka'});$('date').textContent=n.toLocaleDateString('bn-BD',{timeZone:'Asia/Dhaka',weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+tick();setInterval(tick,1000);setInterval(()=>{if(!document.activeElement.matches('select'))render()},60000);
+function ageMsg(){const v=$('dob').value;if(!v)return;const t=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka'}).format(new Date());let y=t.slice(0,4)-v.slice(0,4);if(t.slice(5)<v.slice(5))y--;$('ageMsg').textContent=`আজ বয়স ${num(y)} বছর। ৩২ বছর পূর্ণ হয়: ${bn(at((+v.slice(0,4)+32)+v.slice(4)+'T00:00'))}`}
+$('dob').value=store.get('dob','');ageMsg();
+$('dob').onchange=()=>{store.set('dob',$('dob').value);ageMsg();render()};
+['q','grade','from','to','sort'].forEach(i=>$(i).addEventListener('input',render));
+$('reset').onclick=()=>{['q','grade','from','to'].forEach(i=>$(i).value='');$('sort').value='end';setView('all')};
+function setView(v){view=v;[...$('tabs').children].forEach(b=>b.classList.toggle('on',b.dataset.v===v));render()}
+$('tabs').onclick=e=>{const v=e.target.dataset.v;if(v)setView(v)};
+$('grid').onchange=e=>{const id=e.target.dataset.id;if(id){track[id]=+e.target.value;store.set('track',track);render()}};
+$('grid').onclick=e=>{const id=e.target.dataset.del;if(id){custom=custom.filter(j=>j.id!==id);store.set('custom',custom);render()}};
+$('add').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim();if(![v('n_apply'),v('n_circ')].every(u=>/^https?:\/\//i.test(u)))return;
+  custom.push({id:'c'+Date.now(),custom:1,org:v('n_org'),end:v('n_end')+'T23:59',apply:v('n_apply'),circ:v('n_circ'),posts:[[v('n_post'),+v('n_grade')||null,'নিজে যোগ করা','c']]});
+  store.set('custom',custom);e.target.reset();render()};
+const PAY=[156000,132000,113000,100000,86000,71000,58000,46000,44000,32000,25000,24300,24000,23500,22800,21900,21400,21000,20500,20000];
+$('pay').innerHTML=PAY.map((p,i)=>`<span class="chip">Grade ${i+1}: ৳${num(p)}</span>`).join('');
+render();
+fetch('feed.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+  $('feed').hidden=false;
+  $('feedTime').textContent='সর্বশেষ আপডেট: '+new Date(d.updated).toLocaleString('bn-BD',{timeZone:'Asia/Dhaka'})+' · ★ = শিরোনামে কম্পিউটার/প্রোগ্রামার/ICT আছে';
+  $('feedList').innerHTML=d.items.filter(x=>/^https?:/.test(x.link)).sort((a,b)=>b.match-a.match).map(x=>`<li>${x.match?'★ ':''}<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a> <span class="src">${bn(new Date(x.date))}</span></li>`).join('');
+}).catch(()=>{});
+</script>
+</body>
+</html>
