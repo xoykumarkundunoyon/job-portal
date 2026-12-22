@@ -81,6 +81,28 @@ body{overflow-wrap:anywhere}
  table{min-width:0!important;font-size:.82rem}td,th{padding:5px}
 }
 </style>
+<style id="skycss">
+#sky{position:relative;height:88px;margin:-4px -8px 8px;border-radius:12px;overflow:hidden;transition:background 1s}
+#sky.day{background:linear-gradient(#4aa8e8,#bfe6ff)}
+#sky.night{background:linear-gradient(#050b24,#1c2b55)}
+#sky span{position:absolute;display:block}
+.sun,.moon{top:16px;right:36px;width:48px;height:48px;border-radius:50%}
+.sun{background:#ffd23f;box-shadow:0 0 22px 8px #ffd23f99}
+.sun::before{content:"";position:absolute;inset:-13px;border-radius:50%;background:repeating-conic-gradient(#ffd23f 0 9deg,#0000 9deg 30deg);-webkit-mask:radial-gradient(#0000 62%,#000 63%);mask:radial-gradient(#0000 62%,#000 63%);animation:spin 14s linear infinite}
+.moon{background:radial-gradient(circle at 35% 35%,#fffdf0,#e9e4c4);animation:glow 3.5s ease-in-out infinite}
+.moon::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#cfc9a555;left:26px;top:24px;box-shadow:-14px 8px 0 -2px #cfc9a566}
+.day .moon,.day .stars,.night .sun{display:none!important}
+.stars{left:18px;top:18px;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:40px 30px #fff,85px 4px #fff,130px 46px #fff,175px 14px #fff,60px 58px #fff,210px 52px #fff;animation:twinkle 2.4s ease-in-out infinite alternate}
+.cloud{width:62px;height:20px;border-radius:20px;background:#fff;opacity:.92;left:-90px}
+.cloud::before{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:inherit;left:14px;top:-14px}
+.night .cloud{background:#8592b8;opacity:.55}
+.c1{top:42px;animation:drift 22s linear infinite}
+.c2{top:22px;scale:.65;animation:drift 34s linear -17s infinite}
+@keyframes spin{to{rotate:360deg}}
+@keyframes glow{0%,100%{box-shadow:0 0 14px 4px #fff6c255}50%{box-shadow:0 0 34px 14px #fff6c299}}
+@keyframes twinkle{from{opacity:.35}to{opacity:1}}
+@keyframes drift{from{left:-90px}to{left:110%}}
+</style>
 </head>
 <body>
 <style>
@@ -98,7 +120,9 @@ h1{font-size:1.75rem;line-height:1.25}
 <div id="top"></div>
 <header><div class="wrap hero">
 <div><h1>BD Govt Job Circular Matching Portal For Arthi Mitra</h1><p>চলমান সরকারি সার্কুলার · Grade 20–1 · বয়স ও যোগ্যতা যাচাই · আবেদন ট্র্যাকার</p></div>
-<div class="clock"><div>ঢাকা, বাংলাদেশ</div><div id="time">--:--:--</div><div id="date"></div>
+<div class="clock"><div id="sky" class="day" aria-hidden="true">
+<span class="stars"></span><span class="sun"></span><span class="moon"></span><span class="cloud c1"></span><span class="cloud c2"></span></div>
+<div>ঢাকা, বাংলাদেশ · <span id="part"></span></div><div id="time">--:--:--</div><div id="date"></div>
 <div class="qrow"><span id="quote"></span><button id="nq" aria-label="নতুন কোটেশন">↻</button></div></div>
 </div></header>
 <style>
@@ -265,7 +289,13 @@ const quote=()=>{$('quote').textContent=$('quote').title=QUOTES[qi]};
 const next=()=>{qi=(qi+1+Math.floor(Math.random()*(QUOTES.length-1)))%QUOTES.length;quote()};
 $('nq').onclick=next;quote();setInterval(next,30000);
 function tick(){const n=new Date();$('time').textContent=n.toLocaleTimeString('en-US',{timeZone:'Asia/Dhaka'});$('date').textContent=n.toLocaleDateString('bn-BD',{timeZone:'Asia/Dhaka',weekday:'long',day:'numeric',month:'long',year:'numeric'})}
-tick();setInterval(tick,1000);setInterval(()=>{if(!document.activeElement.matches('select'))render()},60000);
+tick();setInterval(tick,1000);
+function sky(){
+  const[h,m]=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dhaka',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()).split(':').map(Number);
+  const t=h*60+m,day=t>=390&&t<1035;
+  $('sky').className=day?'day':'night';$('part').textContent=day?'দিন ☀️':'রাত 🌙';
+}
+sky();setInterval(sky,60000);setInterval(()=>{if(!document.activeElement.matches('select'))render()},60000);
 function ageMsg(){const v=$('dob').value;if(!v)return;const t=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka'}).format(new Date());let y=t.slice(0,4)-v.slice(0,4);if(t.slice(5)<v.slice(5))y--;$('ageMsg').textContent=`আজ বয়স ${num(y)} বছর। ৩২ বছর পূর্ণ হয়: ${bn(at((+v.slice(0,4)+32)+v.slice(4)+'T00:00'))}`}
 $('dob').value=store.get('dob','');ageMsg();
 $('dob').onchange=()=>{store.set('dob',$('dob').value);ageMsg();render()};
