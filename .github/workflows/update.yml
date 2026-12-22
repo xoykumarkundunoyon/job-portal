@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: mkdir -p site && cp index.html site/ && python update.py
+      - run: mkdir -p site && cp index.html news.html cv.enc site/ && python update.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

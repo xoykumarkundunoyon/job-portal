@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>নতুন চাকরির খবর</title>
+<meta name="claude:search" content="A Bangla and English portal of Bangladesh government job circulars with deadlines, countdowns, apply links, grade and date filters, an age check, CV matching for Arthi Mitra and an application tracker.">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f4;--card:#fff;--tx:#10201b;--mu:#566862;--bd:#dde5e2;--g:#006a4e;--gs:#e5f3ee;--r:#c4213a;--rs:#fdecee;--a:#8a5a00;--as:#fff4da}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1614;--card:#16211e;--tx:#e7efec;--mu:#9db0a9;--bd:#2a3a35;--g:#2fbf8f;--gs:#163329;--r:#ff6b7d;--rs:#3a1c22;--a:#f2c14e;--as:#352a10}}
+:root[data-theme=dark]{--bg:#0e1614;--card:#16211e;--tx:#e7efec;--mu:#9db0a9;--bd:#2a3a35;--g:#2fbf8f;--gs:#163329;--r:#ff6b7d;--rs:#3a1c22;--a:#f2c14e;--as:#352a10}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.6 'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+.wrap{max-width:1180px;margin:auto;padding:0 16px}
+a{color:var(--g)}
+button,input,select{font:inherit;color:inherit}
+input,select{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 10px;width:100%}
+button,.btn{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:7px 13px;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block;color:var(--tx)}
+button.on,.btn.pri{background:#006a4e;border-color:#006a4e;color:#fff}
+:focus-visible{outline:3px solid #e8a317;outline-offset:2px}
+.panel,.job{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:60px}
+#nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+#nav .wrap{display:flex;gap:4px;align-items:center;overflow-x:auto;padding-top:7px;padding-bottom:7px}
+#nav a{white-space:nowrap;text-decoration:none;font-weight:600;padding:4px 11px;border-radius:99px;color:var(--tx)}
+#nav a:hover{background:var(--gs)}
+#theme{margin-left:auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat{text-align:left;padding:12px 14px;border-radius:14px}
+.stat b{display:block;font-size:1.8rem;line-height:1.2;color:var(--g)}
+.panel,.job,button,.btn,input,select{transition:transform .2s,box-shadow .2s,background-color .2s,border-color .2s}
+.job{box-shadow:0 4px 14px #0000000d}
+.job:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0000001f}
+button:hover,.btn:hover{transform:translateY(-1px)}
+.bar{height:5px;background:var(--bd);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--g)}
+.bar i.hot{background:var(--r)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.first .job{animation:rise .45s ease both}
+#up{position:fixed;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#006a4e;color:#fff;box-shadow:0 8px 20px #0004}
+#up[hidden]{display:none}
+</style>
+<style>
+.lock{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.lock form{width:min(100%,320px);display:flex;flex-direction:column;gap:8px}
+.lock input{text-align:center;letter-spacing:.3em}
+.lock .links{justify-content:center}
+#pwMsg{font-weight:700;color:var(--r)}
+#cvBox:not(:empty){animation:rise .4s ease both}
+</style>
+</head>
+<body><main class="wrap" style="padding-top:16px;padding-bottom:30px">
+<p><a class="btn" href="./">← মূল পোর্টাল</a></p>
+<section class="panel" style="margin-top:14px"><h2>🆕 অটো সংগ্রহ করা নতুন খবর (যাচাই বাকি)</h2><p class="src" id="feedTime">লোড হচ্ছে...</p><ul id="feedList"></ul><button id="more" hidden>আরও দেখুন</button></section></main>
+<script>
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bn=d=>d.toLocaleDateString('bn-BD',{timeZone:'Asia/Dhaka',day:'numeric',month:'long',year:'numeric'});
+try{const t=JSON.parse(localStorage.getItem('theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}
+fetch('feed.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+  
+  $('feedTime').textContent='সর্বশেষ আপডেট: '+new Date(d.updated).toLocaleString('bn-BD',{timeZone:'Asia/Dhaka'})+' · ★ = শিরোনামে কম্পিউটার/প্রোগ্রামার/ICT আছে';
+  $('feedList').innerHTML=d.items.filter(x=>/^https?:/.test(x.link)).sort((a,b)=>b.match-a.match).map(x=>`<li>${x.match?'★ ':''}<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a> <span class="src">${bn(new Date(x.date))}</span></li>`).join('');
+  const li=[...$('feedList').children];li.slice(10).forEach(e=>e.hidden=true);$('more').hidden=li.length<=10;$('more').onclick=()=>{li.forEach(e=>e.hidden=false);$('more').hidden=true};
+}).catch(()=>{$('feedTime').textContent='খবর লোড করা যায়নি। পরে আবার চেষ্টা করুন।'});
+</script></body></html>
